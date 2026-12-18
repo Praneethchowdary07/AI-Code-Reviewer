@@ -1,6 +1,16 @@
+![AI Code Reviewer](assets/cover.svg)
+
 # 🔥 AI Code Reviewer
 
 An AI-powered web application that analyzes GitHub repositories and provides insights along with interactive Q&A.
+
+---
+
+## 📸 Screenshots
+
+![Frontend](screenshots/frontend.png)
+
+![Backend API docs](screenshots/backenddocs.png)
 
 ---
 
